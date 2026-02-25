@@ -3,7 +3,7 @@ package dam.exer_1
 import kotlin.IntArray
 
 fun exer1_A() {
-     val array = IntArray(50) {i -> (i+1)*(i+1)}
+     val array = IntArray(50,{ i -> (i+1) * (i+1)})
      for (i in array) {
           println(i)
      }
@@ -18,11 +18,11 @@ fun exer1_B() {
 }
 
 fun exer1_C() {
-     val array = Array(50) {i -> ((i+1)*(i+1)).toString()}
+     val array = Array(50) {i -> ((i+1)*(i+1))}
      for (i in array) {
           println(i)
      }
 }
 fun main(){
-     exer1_C()
+     exer1_A()
 }
