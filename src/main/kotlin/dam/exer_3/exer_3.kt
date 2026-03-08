@@ -19,9 +19,4 @@ fun main() {
     for (height in first15) {
         println("%.2f".format(height))
     }
-
-    println("Sequência completa das alturas modeladas: ")
-    for (height in heights) {
-        println("%.2f".format(height))
-    }
 }
