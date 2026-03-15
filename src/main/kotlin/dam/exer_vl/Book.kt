@@ -1,0 +1,29 @@
+package dam.exer_vl
+
+class Book(
+    val title: String,
+    val author: String,
+    val publicationYear: Int,
+    availableCopies: Int
+) {
+
+    var availableCopies = availableCopies
+        set(value) {
+            if (value >= 0) {
+                field = value
+                if (value == 0) println("Warning: Book is now out of stock!")
+            }
+        }
+
+    val era: String
+        get() = when {
+            publicationYear < 1980 -> "Classic"
+            publicationYear <= 2010 -> "Modern"
+            else -> "Contemporary"
+        }
+
+    // Print at creation
+    init {
+        println("Book '$title' by $author has been added to the library.")
+    }
+}
