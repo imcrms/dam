@@ -22,7 +22,6 @@ open class Book(
             else -> "Contemporary"
         }
 
-    // Print at creation
     init {
         println("Book '$title' by $author has been added to the library.")
     }
