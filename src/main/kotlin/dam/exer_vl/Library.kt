@@ -35,7 +35,7 @@ class Library(val name: String) {
     fun searchByAuthor(author: String) {
         val results = books.filter { it.author == author }
         if (results.isNotEmpty()) {
-            results.forEach { println("- ${it.title} (${it.era})") }
+            results.forEach { println("- ${it.title} (${it.publicationEra})") }
         } else {
             println("No books found for this author.")
         }

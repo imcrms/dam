@@ -11,11 +11,13 @@ open class Book(
         set(value) {
             if (value >= 0) {
                 field = value
-                if (value == 0) println("Warning: Book is now out of stock!")
+                if (value == 0){
+                    println("Warning: Book is now out of stock!")
+                }
             }
         }
 
-    val era: String
+    val publicationEra: String
         get() = when {
             publicationYear < 1980 -> "Classic"
             publicationYear <= 2010 -> "Modern"
